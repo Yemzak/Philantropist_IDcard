@@ -1,0 +1,22 @@
+.container {
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+  font-family: Arial;
+}
+
+.form {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input {
+  padding: 8px;
+}
+
+button {
+  padding: 8px;
+  cursor: pointer;
+}
